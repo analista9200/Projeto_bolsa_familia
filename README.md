@@ -1,4 +1,5 @@
 ## Projeto Big Data com Apache Spark
+## Autor: Francysberto Santos
 
 ### Descrição
 Projeto para análise de dados CSV utilizando Apache Spark.
